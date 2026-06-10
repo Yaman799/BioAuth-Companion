@@ -1,0 +1,15 @@
+{
+  "missingFiles": [],
+  "addedFiles": [
+    "PHASE_11_1_QR_PAIRING_HOTFIX_REPORT.md"
+  ],
+  "changedFiles": [
+    "PHASE_11_REPORT.md",
+    "PHASE_11_TESTING_NOTES.md",
+    "README.md",
+    "app/build.gradle.kts",
+    "app/src/main/java/com/bioauth/companion/ui/screens/PairingScreen.kt",
+    "app/src/main/java/com/bioauth/companion/ui/screens/SettingsScreen.kt",
+    "scripts/validate_project.py"
+  ]
+}

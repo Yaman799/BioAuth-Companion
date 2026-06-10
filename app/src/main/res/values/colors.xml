@@ -1,0 +1,9 @@
+<resources>
+    <color name="bioauth_dark">#050B12</color>
+    <color name="bioauth_panel">#0B1722</color>
+    <color name="bioauth_panel_soft">#102536</color>
+    <color name="bioauth_cyan">#18D7F5</color>
+    <color name="bioauth_green">#65D83A</color>
+    <color name="bioauth_yellow">#FFC857</color>
+    <color name="bioauth_red">#FF4D57</color>
+</resources>

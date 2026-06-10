@@ -1,0 +1,20 @@
+<resources>
+    <style name="Theme.BioAuthCompanion.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/bioauth_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/bioauth_dark</item>
+        <item name="postSplashScreenTheme">@style/Theme.BioAuthCompanion</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.BioAuthCompanion" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/bioauth_dark</item>
+        <item name="android:statusBarColor">@color/bioauth_dark</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
